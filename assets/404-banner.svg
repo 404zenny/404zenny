@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1">
+  <stop stop-color="#090a0d"/>
+  <stop offset="1" stop-color="#111319"/>
+ </linearGradient>
+ <linearGradient id="line">
+  <stop stop-color="#555d69" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#9ca3af" stop-opacity=".7"/>
+  <stop offset="1" stop-color="#555d69" stop-opacity="0"/>
+ </linearGradient>
+</defs>
+<rect width="1200" height="360" fill="url(#bg)"/>
+<path d="M0 290H1200 M0 70H1200"
+stroke="#ffffff" stroke-opacity=".07"/>
+<path d="M70 0V360 M1130 0V360"
+stroke="#ffffff" stroke-opacity=".05"/>
+<text x="78" y="205" fill="#f4f4f5"
+font-family="Arial,sans-serif" font-size="166"
+font-weight="800" letter-spacing="-12">404</text>
+<rect x="80" y="235" width="280" height="2" fill="url(#line)"/>
+<text x="82" y="275" fill="#b6bbc4"
+font-family="Arial,sans-serif" font-size="19"
+letter-spacing="7">Z E N N Y</text>
+<text x="82" y="316" fill="#858b96"
+font-family="Arial,sans-serif" font-size="13"
+letter-spacing="3">WE MAKE 404 200.</text>
+<text x="1115" y="320" fill="#656b76"
+font-family="monospace" font-size="12"
+text-anchor="end">SYSTEM / 200</text>
+<circle cx="1115" cy="45" r="4" fill="#aeb5c0"/>
+</svg>
